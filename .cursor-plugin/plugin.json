@@ -1,0 +1,32 @@
+{
+  "name": "wiz-by-tradingwizard",
+  "displayName": "Wiz by TradingWizard",
+  "version": "1.0.0",
+  "description": "Live market intelligence, macro context, transparent AI bot reads, and private portfolio tools inside Cursor.",
+  "author": {
+    "name": "TradingWizard",
+    "email": "hi@tradingwizard.ai"
+  },
+  "publisher": "TradingWizard",
+  "homepage": "https://www.tradingwizard.ai/mcp?client=cursor",
+  "repository": "https://github.com/HugoRS00/wiz-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/wiz.png",
+  "keywords": [
+    "trading",
+    "markets",
+    "market-data",
+    "portfolio",
+    "ai-bots",
+    "mcp"
+  ],
+  "category": "data-analytics",
+  "tags": [
+    "finance",
+    "research",
+    "market-intelligence",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

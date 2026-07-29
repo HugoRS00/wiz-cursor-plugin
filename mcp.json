@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tradingwizard": {
+      "url": "https://www.tradingwizard.ai/api/mcp"
+    }
+  }
+}
